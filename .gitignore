@@ -1,0 +1,32 @@
+# system and editor files
+.DS_Store
+.idea/
+*.iml
+xcuserdata/
+
+# flutter generated files
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+
+# android generated files
+.gradle/
+.cxx/
+local.properties
+gradlew
+gradlew.bat
+gradle-wrapper.jar
+GeneratedPluginRegistrant.*
+
+# ios generated files
+ephemeral/
+Generated.xcconfig
+flutter_export_environment.sh
+Pods/
+.symlinks/
+DerivedData/
+
+# signing secrets
+key.properties
+*.keystore
+*.jks
