@@ -30,3 +30,7 @@ DerivedData/
 key.properties
 *.keystore
 *.jks
+
+# local files
+/*.pdf
+*.log
