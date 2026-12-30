@@ -1,0 +1,21 @@
+// wmo weather codes: https://open-meteo.com/en/docs
+String describeWeather(int code) => switch (code) {
+  0 => 'Clear sky',
+  1 => 'Mainly clear',
+  2 => 'Partly cloudy',
+  3 => 'Overcast',
+  45 || 48 => 'Fog',
+  51 || 53 || 55 => 'Drizzle',
+  56 || 57 => 'Freezing drizzle',
+  61 => 'Light rain',
+  63 => 'Rain',
+  65 => 'Heavy rain',
+  66 || 67 => 'Freezing rain',
+  71 => 'Light snow',
+  73 || 77 => 'Snow',
+  75 => 'Heavy snow',
+  80 || 81 || 82 => 'Rain showers',
+  85 || 86 => 'Snow showers',
+  95 || 96 || 99 => 'Thunderstorm',
+  _ => 'Unknown',
+};
